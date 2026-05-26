@@ -1,0 +1,35 @@
+version = 1
+revision = 3
+requires-python = ">=3.11"
+
+[[package]]
+name = "argparse-dataclass"
+version = "2.0.0"
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/1a/ff/a2e4e328075ddef2ac3c9431eb12247e4ba707a70324894f1e6b4f43c286/argparse_dataclass-2.0.0.tar.gz", hash = "sha256:09ab641c914a2f12882337b9c3e5086196dbf2ee6bf0ef67895c74002cc9297f", size = 6395, upload-time = "2023-06-11T20:32:54.465Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/b3/66/e6c0a808950ba5a4042e2fcedd577fc7401536c7db063de4d7c36be06f84/argparse_dataclass-2.0.0-py3-none-any.whl", hash = "sha256:3ffc8852a88d9d98d1364b4441a712491320afb91fb56049afd8a51d74bb52d2", size = 8762, upload-time = "2023-06-11T20:32:52.724Z" },
+]
+
+[[package]]
+name = "py2many"
+version = "0.7"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+    { name = "argparse-dataclass" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/78/64/bc742d953f10a8b489a5b0b9dde87bc24c75f135a26e56995cb9e6243380/py2many-0.7.tar.gz", hash = "sha256:751c47aaf964b38231ac254da5f2ad21df5d34269bb1abfd9659a1ea29d54add", size = 192464, upload-time = "2025-07-21T05:30:10.626Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/0a/d3/c595aa81abc0b560f5bf309b82b0dd1913c6ab6bfffb64585e1f91ceb490/py2many-0.7-py3-none-any.whl", hash = "sha256:6ed8194f0104c468ad1a6a4077c1d53f705179cd4aae6f7379c16556ad3ad89f", size = 155090, upload-time = "2025-07-21T05:30:09.326Z" },
+]
+
+[[package]]
+name = "repl-nix-workspace"
+version = "0.1.0"
+source = { virtual = "." }
+dependencies = [
+    { name = "py2many" },
+]
+
+[package.metadata]
+requires-dist = [{ name = "py2many", specifier = ">=0.7" }]

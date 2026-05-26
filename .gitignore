@@ -1,0 +1,48 @@
+# ── Dependencies ──────────────────────────────────────────────────────────────
+node_modules/
+.pythonlibs/
+
+# ── Build output ──────────────────────────────────────────────────────────────
+dist/
+server/public/
+vite.config.ts.*
+
+# ── Environment & Secrets (NEVER upload these) ────────────────────────────────
+.env
+.env.local
+.env.*.local
+
+# ── Python cache ──────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# ── Logs ──────────────────────────────────────────────────────────────────────
+*.log
+logs/
+npm-debug.log*
+
+# ── OS files ──────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── Archives ──────────────────────────────────────────────────────────────────
+*.tar.gz
+*.zip
+
+# ── Replit-specific (not needed outside Replit) ───────────────────────────────
+.replit
+.cache/
+.config/
+.upm/
+.local/
+.agents/
+
+# ── Attached assets / screenshots (private files) ────────────────────────────
+attached_assets/
+
+# ── Temporary validation files created at runtime ────────────────────────────
+py2many-validate-*/
